@@ -1,0 +1,5 @@
+requests
+python-dotenv
+tenacity
+psycopg2-binary
+pytest
